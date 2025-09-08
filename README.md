@@ -1,0 +1,1 @@
+Download the data set for this project and unzip it. Move the resulting gtsrb directory inside of your traffic directory. The data set can be dowloaded from this link: https://cs50.harvard.edu/ai/projects/5/traffic/#:~:text=Download%20the-,data%20set,-for%20this%20project 
